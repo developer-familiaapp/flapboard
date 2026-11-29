@@ -1,1 +1,1 @@
-{"airport":"SBPP","iata":"PMG","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-11-27","2026-11-28"],"departures":[]}
+{"airport":"SBPP","iata":"PMG","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796047200000,"num":"AD4927","dest":"CAMPINAS","destCode":"VCP"}]}

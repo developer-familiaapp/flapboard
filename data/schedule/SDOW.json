@@ -1,1 +1,1 @@
-{"airport":"SDOW","iata":"OIA","tz":"America/Belem","source":"ANAC SIROS","days":["2026-11-27","2026-11-28"],"departures":[]}
+{"airport":"SDOW","iata":"OIA","tz":"America/Belem","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796069400000,"num":"ACN5108","dest":"BELEM","destCode":"BEL"}]}

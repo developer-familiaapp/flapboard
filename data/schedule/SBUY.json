@@ -1,1 +1,1 @@
-{"airport":"SBUY","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-28","2026-11-29"],"departures":[]}
+{"airport":"SBUY","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796049900000,"num":"AD9586","dest":"MANAUS","destCode":"MAO"},{"t":1796076000000,"num":"AD9588","dest":"MANAUS","destCode":"MAO"}]}
