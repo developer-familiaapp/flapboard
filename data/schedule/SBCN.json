@@ -1,1 +1,1 @@
-{"airport":"SBCN","iata":"CLV","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[]}
+{"airport":"SBCN","iata":"CLV","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796157600000,"num":"LA4767","dest":"SAO PAULO","destCode":"GRU"}]}

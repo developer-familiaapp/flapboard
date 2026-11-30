@@ -1,1 +1,1 @@
-{"airport":"SBSO","iata":"SMT","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796049300000,"num":"AD2816","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SBSO","iata":"SMT","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796049300000,"num":"AD2816","dest":"CAMPINAS","destCode":"VCP"},{"t":1796135700000,"num":"AD2816","dest":"CAMPINAS","destCode":"VCP"}]}

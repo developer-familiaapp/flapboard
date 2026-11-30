@@ -1,1 +1,1 @@
-{"airport":"SBPK","iata":"PET","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796067900000,"num":"AD2833","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SBPK","iata":"PET","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796067900000,"num":"AD2833","dest":"CAMPINAS","destCode":"VCP"},{"t":1796137500000,"num":"AD2953","dest":"PORTO ALEGRE","destCode":"POA"},{"t":1796152200000,"num":"G32135","dest":"SAO PAULO","destCode":"CGH"}]}

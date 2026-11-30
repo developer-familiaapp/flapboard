@@ -1,1 +1,1 @@
-{"airport":"SBOI","iata":"OYK","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-11-29","2026-11-30"],"departures":[{"t":1796043900000,"num":"AD9591","dest":"MACAPA","destCode":"MCP"},{"t":1796070600000,"num":"AD9595","dest":"MACAPA","destCode":"MCP"}]}
+{"airport":"SBOI","iata":"OYK","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796043900000,"num":"AD9591","dest":"MACAPA","destCode":"MCP"},{"t":1796070600000,"num":"AD9595","dest":"MACAPA","destCode":"MCP"}]}
