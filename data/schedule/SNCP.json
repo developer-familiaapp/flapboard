@@ -1,1 +1,1 @@
-{"airport":"SNCP","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[]}
+{"airport":"SNCP","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796240400000,"num":"G32109","dest":"SAO PAULO","destCode":"CGH"}]}

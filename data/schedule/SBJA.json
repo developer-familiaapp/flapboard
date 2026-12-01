@@ -1,1 +1,1 @@
-{"airport":"SBJA","iata":"JJG","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796157600000,"num":"LA4771","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBJA","iata":"JJG","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796157600000,"num":"LA4771","dest":"SAO PAULO","destCode":"GRU"}]}

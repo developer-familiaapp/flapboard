@@ -1,1 +1,1 @@
-{"airport":"SBAU","iata":"ARU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796132400000,"num":"AD4154","dest":"CAMPINAS","destCode":"VCP"},{"t":1796147400000,"num":"G31101","dest":"SAO PAULO","destCode":"CGH"}]}
+{"airport":"SBAU","iata":"ARU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796218800000,"num":"AD4154","dest":"CAMPINAS","destCode":"VCP"},{"t":1796233800000,"num":"G31101","dest":"SAO PAULO","destCode":"CGH"}]}

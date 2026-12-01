@@ -1,1 +1,1 @@
-{"airport":"SSVL","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[]}
+{"airport":"SSVL","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796218800000,"num":"ACN5445","dest":"UMUARAMA","destCode":"UMU"}]}

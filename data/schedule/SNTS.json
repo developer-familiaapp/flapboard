@@ -1,1 +1,1 @@
-{"airport":"SNTS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[]}
+{"airport":"SNTS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796219100000,"num":"ACN5369","dest":"SJZA","destCode":"SJZA"}]}

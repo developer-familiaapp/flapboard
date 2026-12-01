@@ -1,1 +1,1 @@
-{"airport":"SBVH","iata":"BVH","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796148300000,"num":"AD2639","dest":"CUIABA","destCode":"CGB"},{"t":1796157300000,"num":"AD4809","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SBVH","iata":"BVH","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[{"t":1796157300000,"num":"AD4809","dest":"CAMPINAS","destCode":"VCP"},{"t":1796243700000,"num":"AD4809","dest":"CAMPINAS","destCode":"VCP"}]}
