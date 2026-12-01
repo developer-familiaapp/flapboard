@@ -1,1 +1,1 @@
-{"airport":"SNCP","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[{"t":1796067600000,"num":"G32109","dest":"SAO PAULO","destCode":"CGH"},{"t":1796077800000,"num":"ACN5465","dest":"FLORIANOPOLIS","destCode":"FLN"}]}
+{"airport":"SNCP","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-11-30","2026-12-01"],"departures":[]}
