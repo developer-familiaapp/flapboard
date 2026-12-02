@@ -1,1 +1,1 @@
-{"airport":"SWMW","iata":"MBZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[]}
+{"airport":"SWMW","iata":"MBZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-02","2026-12-03"],"departures":[{"t":1796322600000,"num":"ACN5317","dest":"BORBA","destCode":"RBB"}]}

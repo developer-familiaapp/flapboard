@@ -1,1 +1,1 @@
-{"airport":"SBIH","iata":"ITB","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-01","2026-12-02"],"departures":[]}
+{"airport":"SBIH","iata":"ITB","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-02","2026-12-03"],"departures":[{"t":1796307600000,"num":"AD4354","dest":"MANAUS","destCode":"MAO"}]}
