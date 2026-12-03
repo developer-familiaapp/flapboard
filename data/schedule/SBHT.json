@@ -1,1 +1,1 @@
-{"airport":"SBHT","iata":"ATM","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[{"t":1796321400000,"num":"AD4463","dest":"BELEM","destCode":"BEL"},{"t":1796407800000,"num":"AD4463","dest":"BELEM","destCode":"BEL"}]}
+{"airport":"SBHT","iata":"ATM","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[{"t":1796407800000,"num":"AD4463","dest":"BELEM","destCode":"BEL"}]}
