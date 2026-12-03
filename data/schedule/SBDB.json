@@ -1,1 +1,1 @@
-{"airport":"SBDB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[{"t":1796306400000,"num":"AD2491","dest":"CAMPINAS","destCode":"VCP"},{"t":1796397000000,"num":"LA3695","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBDB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[{"t":1796397000000,"num":"LA3695","dest":"SAO PAULO","destCode":"GRU"}]}
