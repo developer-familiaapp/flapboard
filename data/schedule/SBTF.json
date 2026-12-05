@@ -1,1 +1,1 @@
-{"airport":"SBTF","iata":"TFF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-04","2026-12-05"],"departures":[{"t":1796504400000,"num":"AD4465","dest":"MANAUS","destCode":"MAO"}]}
+{"airport":"SBTF","iata":"TFF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-05","2026-12-06"],"departures":[{"t":1796504400000,"num":"AD4465","dest":"MANAUS","destCode":"MAO"},{"t":1796590800000,"num":"AD4465","dest":"MANAUS","destCode":"MAO"}]}

@@ -1,1 +1,1 @@
-{"airport":"SBLE","iata":"LEC","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[]}
+{"airport":"SBLE","iata":"LEC","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-05","2026-12-06"],"departures":[{"t":1796574300000,"num":"AD4249","dest":"BELO HORIZONTE","destCode":"CNF"}]}
