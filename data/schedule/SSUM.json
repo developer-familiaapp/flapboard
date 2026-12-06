@@ -1,1 +1,1 @@
-{"airport":"SSUM","iata":"UMU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-04","2026-12-05"],"departures":[]}
+{"airport":"SSUM","iata":"UMU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-06","2026-12-07"],"departures":[{"t":1796657100000,"num":"ACN5445","dest":"CURITIBA","destCode":"CWB"}]}

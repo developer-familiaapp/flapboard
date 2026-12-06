@@ -1,1 +1,1 @@
-{"airport":"SWKO","iata":"CIZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-05","2026-12-06"],"departures":[]}
+{"airport":"SWKO","iata":"CIZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-06","2026-12-07"],"departures":[{"t":1796649000000,"num":"ACN5854","dest":"MANAUS","destCode":"MAO"},{"t":1796667900000,"num":"ACN5321","dest":"CARAUARI","destCode":"CAF"},{"t":1796677800000,"num":"ACN5342","dest":"MANAUS","destCode":"MAO"}]}
