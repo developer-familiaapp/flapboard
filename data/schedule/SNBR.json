@@ -1,1 +1,1 @@
-{"airport":"SNBR","iata":"BRA","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-06","2026-12-07"],"departures":[{"t":1796587200000,"num":"AD4156","dest":"BELO HORIZONTE","destCode":"CNF"},{"t":1796673600000,"num":"AD4156","dest":"BELO HORIZONTE","destCode":"CNF"}]}
+{"airport":"SNBR","iata":"BRA","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-06","2026-12-07"],"departures":[{"t":1796673600000,"num":"AD4156","dest":"BELO HORIZONTE","destCode":"CNF"}]}
