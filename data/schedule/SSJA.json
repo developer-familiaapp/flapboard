@@ -1,1 +1,1 @@
-{"airport":"SSJA","iata":"JCB","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-03","2026-12-04"],"departures":[]}
+{"airport":"SSJA","iata":"JCB","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-07","2026-12-08"],"departures":[{"t":1796739900000,"num":"ACN5451","dest":"FLORIANOPOLIS","destCode":"FLN"}]}

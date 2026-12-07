@@ -1,1 +1,1 @@
-{"airport":"SBTU","iata":"TUR","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-05","2026-12-06"],"departures":[]}
+{"airport":"SBTU","iata":"TUR","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-07","2026-12-08"],"departures":[{"t":1796734200000,"num":"ACN5327","dest":"SNEB","destCode":"SNEB"}]}

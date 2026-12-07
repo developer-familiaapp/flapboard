@@ -1,1 +1,1 @@
-{"airport":"SWCA","iata":"CAF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-04","2026-12-05"],"departures":[]}
+{"airport":"SWCA","iata":"CAF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-07","2026-12-08"],"departures":[{"t":1796737500000,"num":"ACN5951","dest":"SBUY","destCode":"SBUY"},{"t":1796748600000,"num":"ACN5953","dest":"SBUY","destCode":"SBUY"},{"t":1796758500000,"num":"ACN5955","dest":"SBUY","destCode":"SBUY"}]}
