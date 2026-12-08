@@ -1,1 +1,1 @@
-{"airport":"SBPO","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796752200000,"num":"AD4503","dest":"CAMPINAS","destCode":"VCP"},{"t":1796841000000,"num":"AD2958","dest":"CURITIBA","destCode":"CWB"}]}
+{"airport":"SBPO","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796841000000,"num":"AD2958","dest":"CURITIBA","destCode":"CWB"}]}
