@@ -1,1 +1,1 @@
-{"airport":"SBLJ","iata":"LAJ","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-05","2026-12-06"],"departures":[]}
+{"airport":"SBLJ","iata":"LAJ","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796839500000,"num":"ACN5461","dest":"FLORIANOPOLIS","destCode":"FLN"}]}

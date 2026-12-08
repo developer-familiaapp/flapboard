@@ -1,1 +1,1 @@
-{"airport":"SBCR","iata":"CMG","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-12-07","2026-12-08"],"departures":[]}
+{"airport":"SBCR","iata":"CMG","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796826300000,"num":"AD2691","dest":"CAMPINAS","destCode":"VCP"}]}
