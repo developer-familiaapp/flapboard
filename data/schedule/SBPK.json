@@ -1,1 +1,1 @@
-{"airport":"SBPK","iata":"PET","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796757000000,"num":"G32135","dest":"SAO PAULO","destCode":"CGH"},{"t":1796850900000,"num":"LA4745","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBPK","iata":"PET","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[{"t":1796850900000,"num":"LA4745","dest":"SAO PAULO","destCode":"GRU"}]}
