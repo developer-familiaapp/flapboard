@@ -1,1 +1,1 @@
-{"airport":"SDOW","iata":"OIA","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-07","2026-12-08"],"departures":[]}
+{"airport":"SDOW","iata":"OIA","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-10","2026-12-11"],"departures":[{"t":1796994000000,"num":"ACN5108","dest":"PARAUAPEBAS","destCode":"CKS"}]}

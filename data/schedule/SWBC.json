@@ -1,1 +1,1 @@
-{"airport":"SWBC","iata":"BAZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-08","2026-12-09"],"departures":[]}
+{"airport":"SWBC","iata":"BAZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-10","2026-12-11"],"departures":[{"t":1797015300000,"num":"ACN5319","dest":"MANAUS","destCode":"MAO"}]}
