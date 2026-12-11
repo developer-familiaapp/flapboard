@@ -1,1 +1,1 @@
-{"airport":"SNPD","iata":"POJ","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-10","2026-12-11"],"departures":[]}
+{"airport":"SNPD","iata":"POJ","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-11","2026-12-12"],"departures":[{"t":1797084300000,"num":"ACN5133","dest":"BELO HORIZONTE","destCode":"CNF"}]}

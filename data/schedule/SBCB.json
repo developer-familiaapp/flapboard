@@ -1,1 +1,1 @@
-{"airport":"SBCB","iata":"CFB","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-10","2026-12-11"],"departures":[{"t":1797028800000,"num":"LA4615","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBCB","iata":"CFB","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-11","2026-12-12"],"departures":[{"t":1797028800000,"num":"LA4615","dest":"SAO PAULO","destCode":"GRU"},{"t":1797083700000,"num":"AD9271","dest":"BELO HORIZONTE","destCode":"CNF"}]}
