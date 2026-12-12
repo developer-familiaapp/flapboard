@@ -1,1 +1,1 @@
-{"airport":"SBJI","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-11","2026-12-12"],"departures":[{"t":1797083700000,"num":"LA4729","dest":"SAO PAULO","destCode":"GRU"},{"t":1797107400000,"num":"AD4681","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SBJI","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-12","2026-12-13"],"departures":[{"t":1797083700000,"num":"LA4729","dest":"SAO PAULO","destCode":"GRU"},{"t":1797107400000,"num":"AD4681","dest":"CAMPINAS","destCode":"VCP"}]}
