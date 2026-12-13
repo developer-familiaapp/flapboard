@@ -1,1 +1,1 @@
-{"airport":"SBNM","iata":"GEL","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-12","2026-12-13"],"departures":[{"t":1797175500000,"num":"AD2992","dest":"PORTO ALEGRE","destCode":"POA"}]}
+{"airport":"SBNM","iata":"GEL","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-13","2026-12-14"],"departures":[{"t":1797175500000,"num":"AD2992","dest":"PORTO ALEGRE","destCode":"POA"},{"t":1797261900000,"num":"AD2992","dest":"PORTO ALEGRE","destCode":"POA"},{"t":1797270900000,"num":"G32143","dest":"SAO PAULO","destCode":"CGH"}]}

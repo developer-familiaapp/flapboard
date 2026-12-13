@@ -1,1 +1,1 @@
-{"airport":"SNCL","iata":"","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-12","2026-12-13"],"departures":[]}
+{"airport":"SNCL","iata":"","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-13","2026-12-14"],"departures":[{"t":1797266700000,"num":"ABJ1407","dest":"SALVADOR","destCode":"SSA"}]}
