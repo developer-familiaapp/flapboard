@@ -1,1 +1,1 @@
-{"airport":"SSIM","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-10","2026-12-11"],"departures":[]}
+{"airport":"SSIM","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-14","2026-12-15"],"departures":[{"t":1797367500000,"num":"ACN5453","dest":"FLORIANOPOLIS","destCode":"FLN"}]}

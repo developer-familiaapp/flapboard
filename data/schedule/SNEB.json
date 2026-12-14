@@ -1,1 +1,1 @@
-{"airport":"SNEB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-12","2026-12-13"],"departures":[]}
+{"airport":"SNEB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-14","2026-12-15"],"departures":[{"t":1797345300000,"num":"ACN5327","dest":"BELEM","destCode":"BEL"}]}
