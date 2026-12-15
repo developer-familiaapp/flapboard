@@ -1,1 +1,1 @@
-{"airport":"SWPI","iata":"PIN","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-14","2026-12-15"],"departures":[]}
+{"airport":"SWPI","iata":"PIN","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-15","2026-12-16"],"departures":[{"t":1797432000000,"num":"AD4245","dest":"MANAUS","destCode":"MAO"}]}

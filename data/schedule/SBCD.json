@@ -1,1 +1,1 @@
-{"airport":"SBCD","iata":"CFC","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-12","2026-12-13"],"departures":[]}
+{"airport":"SBCD","iata":"CFC","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-15","2026-12-16"],"departures":[{"t":1797431100000,"num":"ACN5457","dest":"FLORIANOPOLIS","destCode":"FLN"}]}
