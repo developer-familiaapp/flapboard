@@ -1,1 +1,1 @@
-{"airport":"SSBL","iata":"BNU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-15","2026-12-16"],"departures":[]}
+{"airport":"SSBL","iata":"BNU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-16","2026-12-17"],"departures":[{"t":1797529800000,"num":"ACN5455","dest":"FLORIANOPOLIS","destCode":"FLN"}]}
