@@ -1,1 +1,1 @@
-{"airport":"SNGN","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-16","2026-12-17"],"departures":[]}
+{"airport":"SNGN","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-17","2026-12-18"],"departures":[{"t":1797620700000,"num":"ACN5103","dest":"RECIFE","destCode":"REC"}]}

@@ -1,1 +1,1 @@
-{"airport":"SBUR","iata":"UBA","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-16","2026-12-17"],"departures":[{"t":1797461100000,"num":"LA4747","dest":"SAO PAULO","destCode":"GRU"},{"t":1797516300000,"num":"AD6123","dest":"BELO HORIZONTE","destCode":"CNF"}]}
+{"airport":"SBUR","iata":"UBA","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-17","2026-12-18"],"departures":[{"t":1797516300000,"num":"AD6123","dest":"BELO HORIZONTE","destCode":"CNF"},{"t":1797602700000,"num":"AD6123","dest":"BELO HORIZONTE","destCode":"CNF"}]}

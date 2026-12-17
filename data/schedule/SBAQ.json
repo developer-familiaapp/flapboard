@@ -1,1 +1,1 @@
-{"airport":"SBAQ","iata":"AQA","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-16","2026-12-17"],"departures":[]}
+{"airport":"SBAQ","iata":"AQA","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-17","2026-12-18"],"departures":[{"t":1797622200000,"num":"ACN5199","dest":"CAMPINAS","destCode":"VCP"}]}
