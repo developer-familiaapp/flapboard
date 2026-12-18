@@ -1,1 +1,1 @@
-{"airport":"SNSS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-17","2026-12-18"],"departures":[]}
+{"airport":"SNSS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-18","2026-12-19"],"departures":[{"t":1797690000000,"num":"ACN5113","dest":"BELO HORIZONTE","destCode":"CNF"}]}
