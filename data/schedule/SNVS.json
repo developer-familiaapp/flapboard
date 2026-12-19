@@ -1,1 +1,1 @@
-{"airport":"SNVS","iata":"BVS","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-19","2026-12-20"],"departures":[{"t":1797686700000,"num":"ACN5861","dest":"BELEM","destCode":"BEL"},{"t":1797775800000,"num":"ACN5320","dest":"BELEM","destCode":"BEL"}]}
+{"airport":"SNVS","iata":"BVS","tz":"America/Belem","source":"ANAC SIROS","days":["2026-12-19","2026-12-20"],"departures":[{"t":1797775800000,"num":"ACN5320","dest":"BELEM","destCode":"BEL"}]}
