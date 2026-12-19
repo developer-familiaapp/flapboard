@@ -1,1 +1,1 @@
-{"airport":"SBAT","iata":"AFL","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-12-17","2026-12-18"],"departures":[]}
+{"airport":"SBAT","iata":"AFL","tz":"America/Campo_Grande","source":"ANAC SIROS","days":["2026-12-19","2026-12-20"],"departures":[{"t":1797790200000,"num":"AD2633","dest":"CUIABA","destCode":"CGB"},{"t":1797798900000,"num":"AD4242","dest":"CAMPINAS","destCode":"VCP"}]}
