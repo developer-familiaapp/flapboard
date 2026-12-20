@@ -1,1 +1,1 @@
-{"airport":"SBCZ","iata":"CZS","tz":"America/Rio_Branco","source":"ANAC SIROS","days":["2026-12-19","2026-12-20"],"departures":[{"t":1797788100000,"num":"G31759","dest":"RIO BRANCO","destCode":"RBR"}]}
+{"airport":"SBCZ","iata":"CZS","tz":"America/Rio_Branco","source":"ANAC SIROS","days":["2026-12-20","2026-12-21"],"departures":[{"t":1797788100000,"num":"G31759","dest":"RIO BRANCO","destCode":"RBR"},{"t":1797874500000,"num":"G31759","dest":"RIO BRANCO","destCode":"RBR"}]}
