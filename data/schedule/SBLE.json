@@ -1,1 +1,1 @@
-{"airport":"SBLE","iata":"LEC","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-20","2026-12-21"],"departures":[]}
+{"airport":"SBLE","iata":"LEC","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-23","2026-12-24"],"departures":[{"t":1798122600000,"num":"AD4249","dest":"SALVADOR","destCode":"SSA"}]}
