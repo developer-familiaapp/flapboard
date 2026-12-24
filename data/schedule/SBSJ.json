@@ -1,1 +1,1 @@
-{"airport":"SBSJ","iata":"SJK","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-23","2026-12-24"],"departures":[]}
+{"airport":"SBSJ","iata":"SJK","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-24","2026-12-25"],"departures":[{"t":1798236600000,"num":"G32117","dest":"RIO DE JANEIRO","destCode":"GIG"}]}
