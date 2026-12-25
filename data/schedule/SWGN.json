@@ -1,1 +1,1 @@
-{"airport":"SWGN","iata":"AUX","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-24","2026-12-25"],"departures":[]}
+{"airport":"SWGN","iata":"AUX","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-25","2026-12-26"],"departures":[{"t":1798264200000,"num":"G32167","dest":"PALMAS","destCode":"PMW"}]}

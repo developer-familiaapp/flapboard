@@ -1,1 +1,1 @@
-{"airport":"SBNM","iata":"GEL","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-24","2026-12-25"],"departures":[]}
+{"airport":"SBNM","iata":"GEL","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-25","2026-12-26"],"departures":[{"t":1798297800000,"num":"G32143","dest":"SAO PAULO","destCode":"CGH"}]}
