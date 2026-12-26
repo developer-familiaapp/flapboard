@@ -1,1 +1,1 @@
-{"airport":"SBRD","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-25","2026-12-26"],"departures":[{"t":1798219800000,"num":"LA4637","dest":"SAO PAULO","destCode":"GRU"},{"t":1798306200000,"num":"LA4637","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBRD","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-25","2026-12-26"],"departures":[{"t":1798306200000,"num":"LA4637","dest":"SAO PAULO","destCode":"GRU"}]}
