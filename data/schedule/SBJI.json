@@ -1,1 +1,1 @@
-{"airport":"SBJI","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-26","2026-12-27"],"departures":[]}
+{"airport":"SBJI","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[{"t":1798466100000,"num":"LA4729","dest":"SAO PAULO","destCode":"GRU"},{"t":1798482300000,"num":"AD2645","dest":"CUIABA","destCode":"CGB"}]}

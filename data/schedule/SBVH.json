@@ -1,1 +1,1 @@
-{"airport":"SBVH","iata":"BVH","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-26","2026-12-27"],"departures":[]}
+{"airport":"SBVH","iata":"BVH","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[{"t":1798490100000,"num":"AD4809","dest":"CAMPINAS","destCode":"VCP"}]}
