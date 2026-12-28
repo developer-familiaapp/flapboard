@@ -1,1 +1,1 @@
-{"airport":"SBML","iata":"MII","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[{"t":1798475100000,"num":"AD4222","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SBML","iata":"MII","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-28","2026-12-29"],"departures":[{"t":1798475100000,"num":"AD4222","dest":"CAMPINAS","destCode":"VCP"},{"t":1798561500000,"num":"AD4222","dest":"CAMPINAS","destCode":"VCP"}]}
