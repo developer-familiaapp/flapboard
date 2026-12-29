@@ -1,1 +1,1 @@
-{"airport":"SBUG","iata":"URG","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-28","2026-12-29"],"departures":[]}
+{"airport":"SBUG","iata":"URG","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-29","2026-12-30"],"departures":[{"t":1798658400000,"num":"AD2996","dest":"PORTO ALEGRE","destCode":"POA"}]}

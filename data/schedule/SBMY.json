@@ -1,1 +1,1 @@
-{"airport":"SBMY","iata":"MNX","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[]}
+{"airport":"SBMY","iata":"MNX","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-29","2026-12-30"],"departures":[{"t":1798655400000,"num":"ACN5314","dest":"MANAUS","destCode":"MAO"}]}

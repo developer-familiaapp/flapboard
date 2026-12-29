@@ -1,1 +1,1 @@
-{"airport":"SWKO","iata":"CIZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-28","2026-12-29"],"departures":[]}
+{"airport":"SWKO","iata":"CIZ","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-29","2026-12-30"],"departures":[{"t":1798636200000,"num":"ACN5854","dest":"MANAUS","destCode":"MAO"}]}
