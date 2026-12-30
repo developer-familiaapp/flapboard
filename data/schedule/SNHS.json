@@ -1,1 +1,1 @@
-{"airport":"SNHS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-29","2026-12-30"],"departures":[]}
+{"airport":"SNHS","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-30","2026-12-31"],"departures":[{"t":1798725900000,"num":"ACN5362","dest":"SNAB","destCode":"SNAB"}]}

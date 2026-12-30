@@ -1,1 +1,1 @@
-{"airport":"SBUA","iata":"SJL","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[]}
+{"airport":"SBUA","iata":"SJL","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-30","2026-12-31"],"departures":[{"t":1798746900000,"num":"AD4775","dest":"MANAUS","destCode":"MAO"}]}

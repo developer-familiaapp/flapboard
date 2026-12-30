@@ -1,1 +1,1 @@
-{"airport":"SSKW","iata":"OAL","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-29","2026-12-30"],"departures":[{"t":1798663500000,"num":"AD4791","dest":"CAMPINAS","destCode":"VCP"}]}
+{"airport":"SSKW","iata":"OAL","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-30","2026-12-31"],"departures":[{"t":1798663500000,"num":"AD4791","dest":"CAMPINAS","destCode":"VCP"},{"t":1798742100000,"num":"AD2651","dest":"CUIABA","destCode":"CGB"}]}
