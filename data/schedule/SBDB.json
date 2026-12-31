@@ -1,1 +1,1 @@
-{"airport":"SBDB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[{"t":1798738800000,"num":"G31975","dest":"SAO PAULO","destCode":"CGH"},{"t":1798816500000,"num":"LA3695","dest":"SAO PAULO","destCode":"GRU"}]}
+{"airport":"SBDB","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[{"t":1798816500000,"num":"LA3695","dest":"SAO PAULO","destCode":"GRU"}]}

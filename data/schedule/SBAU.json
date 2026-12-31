@@ -1,1 +1,1 @@
-{"airport":"SBAU","iata":"ARU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[{"t":1798739400000,"num":"G31101","dest":"SAO PAULO","destCode":"CGH"},{"t":1798825800000,"num":"G31101","dest":"SAO PAULO","destCode":"CGH"}]}
+{"airport":"SBAU","iata":"ARU","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[{"t":1798825800000,"num":"G31101","dest":"SAO PAULO","destCode":"CGH"}]}
