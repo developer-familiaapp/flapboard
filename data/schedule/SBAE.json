@@ -1,1 +1,1 @@
-{"airport":"SBAE","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[]}
+{"airport":"SBAE","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-01","2027-01-02"],"departures":[{"t":1798896300000,"num":"AD4540","dest":"CAMPINAS","destCode":"VCP"},{"t":1798900500000,"num":"AD2327","dest":"MACEIO","destCode":"MCZ"},{"t":1798918800000,"num":"AD2513","dest":"PORTO SEGURO","destCode":"BPS"},{"t":1798923000000,"num":"AD2207","dest":"RECIFE","destCode":"REC"}]}

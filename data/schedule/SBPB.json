@@ -1,1 +1,1 @@
-{"airport":"SBPB","iata":"PHB","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[]}
+{"airport":"SBPB","iata":"PHB","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2027-01-01","2027-01-02"],"departures":[{"t":1798899600000,"num":"LA3559","dest":"FORTALEZA","destCode":"FOR"},{"t":1798915500000,"num":"AD2950","dest":"BELO HORIZONTE","destCode":"CNF"}]}
