@@ -1,1 +1,1 @@
-{"airport":"SBMT","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798891200000,"num":"ACN5344","dest":"ANGRA DOS REIS","destCode":"SDAG"},{"t":1798977600000,"num":"ACN5344","dest":"ANGRA DOS REIS","destCode":"SDAG"}]}
+{"airport":"SBMT","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798977600000,"num":"ACN5344","dest":"ANGRA DOS REIS","destCode":"SDAG"}]}
