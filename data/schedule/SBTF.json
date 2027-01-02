@@ -1,1 +1,1 @@
-{"airport":"SBTF","iata":"TFF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[]}
+{"airport":"SBTF","iata":"TFF","tz":"America/Boa_Vista","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1799010000000,"num":"AD4465","dest":"MANAUS","destCode":"MAO"}]}

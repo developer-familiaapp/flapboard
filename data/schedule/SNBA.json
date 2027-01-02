@@ -1,1 +1,1 @@
-{"airport":"SNBA","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-30","2026-12-31"],"departures":[]}
+{"airport":"SNBA","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1799007600000,"num":"ACN5190","dest":"CAMPINAS","destCode":"VCP"}]}

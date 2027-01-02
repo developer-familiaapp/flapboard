@@ -1,1 +1,1 @@
-{"airport":"SNGI","iata":"GNM","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-30","2026-12-31"],"departures":[]}
+{"airport":"SNGI","iata":"GNM","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798990200000,"num":"ACN5126","dest":"SALVADOR","destCode":"SSA"}]}

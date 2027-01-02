@@ -1,1 +1,1 @@
-{"airport":"SSBZ","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2026-12-27","2026-12-28"],"departures":[]}
+{"airport":"SSBZ","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798989000000,"num":"ACN5871","dest":"RIO DE JANEIRO","destCode":"SBJR"},{"t":1799001600000,"num":"ACN5873","dest":"SAO PAULO","destCode":"SBMT"}]}

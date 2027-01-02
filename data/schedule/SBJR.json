@@ -1,1 +1,1 @@
-{"airport":"SBJR","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-01","2027-01-02"],"departures":[{"t":1798904700000,"num":"ACN5347","dest":"ANGRA DOS REIS","destCode":"SDAG"}]}
+{"airport":"SBJR","iata":"","tz":"America/Sao_Paulo","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798904700000,"num":"ACN5347","dest":"ANGRA DOS REIS","destCode":"SDAG"},{"t":1798991100000,"num":"ACN5347","dest":"ANGRA DOS REIS","destCode":"SDAG"},{"t":1798995300000,"num":"ACN5872","dest":"SSBZ","destCode":"SSBZ"}]}

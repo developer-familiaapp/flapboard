@@ -1,1 +1,1 @@
-{"airport":"SBMS","iata":"MVF","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2026-12-31","2027-01-01"],"departures":[]}
+{"airport":"SBMS","iata":"MVF","tz":"America/Fortaleza","source":"ANAC SIROS","days":["2027-01-02","2027-01-03"],"departures":[{"t":1798998600000,"num":"AD2702","dest":"RECIFE","destCode":"REC"}]}
